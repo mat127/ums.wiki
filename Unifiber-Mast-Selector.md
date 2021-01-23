@@ -1,1 +1,0 @@
-* [Integration Howto](https://github.com/mat127/ums/wiki/How-to-integrate-the-selector-into-a-web-page)
