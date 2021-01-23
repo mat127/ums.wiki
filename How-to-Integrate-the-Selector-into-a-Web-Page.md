@@ -6,16 +6,16 @@
 <div id="ums-mast-selector"></div>
 ```
 
-2. Put following HTML code inside the page `<head>`:
+2. Put the following HTML code inside the page `<head>`:
 
 ```
 <link rel="stylesheet" href="https://mat127.github.io/ums/ums.css">
-<script src="https://mat127.github.io/ums/ums.js" ></script>
+<script src="https://mat127.github.io/ums/ums.js"></script>
 <script>window.onload = function() { MastSelector.build("ums-mast-selector"); };</script>
 ```
 Note that `"ums-mast-selector"` id can be replaced with any other id (e.g. in case of conflict with id already existing within the page). But do not forget to update both the `<div>` and the `MastSelector.build()` call within the inline `<script>` put in the `<head>` section.
 
-In case that design change is necessary (font, colors, etc.) replace the
+In case that design changes are necessary (font, colors, etc.) replace the
 ```
 <link rel="stylesheet" href="https://mat127.github.io/ums/ums.css">
 ```
