@@ -27,7 +27,7 @@ See a [demo](https://mat127.github.io/ums/es-mast-div.html)
 
 1. Decide where within the page `<body>` the selector component should appear and insert the following HTML code there:
 ```
-<iframe frameborder="0" width="200" height="200" src="https://mat127.github.io/ums/index.html"></iframe>
+<iframe frameborder="0" width="300" height="300" src="https://mat127.github.io/ums/iframe.html"></iframe>
 ```
 Select the size and other attributes according to page design.
 
