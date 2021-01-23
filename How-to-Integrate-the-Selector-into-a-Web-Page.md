@@ -21,4 +21,4 @@ In case that design changes are necessary (font, colors, etc.) replace the
 ```
 with your own style definitions.
 
-See a demo at [https://mat127.github.io/ums/](https://mat127.github.io/ums/)
+See a [demo](https://mat127.github.io/ums/es-mast-div.html)
