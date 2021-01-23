@@ -22,3 +22,13 @@ In case that design changes are necessary (font, colors, etc.) replace the
 with your own style definitions.
 
 See a [demo](https://mat127.github.io/ums/es-mast-div.html)
+
+## External `<iframe>`
+
+1. Decide where within the page `<body>` the selector component should appear and insert the following HTML code there:
+```
+<iframe frameborder="0" width="200" height="200" src="https://mat127.github.io/ums/index.html"></iframe>
+```
+Select the size and other attributes according to page design.
+
+See a [demo](https://mat127.github.io/ums/es-mast-iframe.html)
