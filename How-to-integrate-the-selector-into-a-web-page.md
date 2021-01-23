@@ -1,5 +1,3 @@
-# How to integrate the selector into a web page
-
 ## Direct `<div>` rendering
 
 1. Decide where within the page `<body>` the selector component should appear and insert the following HTML code there:
