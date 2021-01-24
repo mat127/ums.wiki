@@ -11,7 +11,7 @@
 ```
 <link rel="stylesheet" href="https://mat127.github.io/ums/ums.css">
 <script src="https://mat127.github.io/ums/ums.js"></script>
-<script>window.addEventListener("load", () => MastSelector.build("ums-mast-selector"));</script>
+<script>MastSelector.register("ums-mast-selector");</script>
 ```
 Note that `"ums-mast-selector"` id can be replaced with any other id (e.g. in case of conflict with id already existing within the page). But do not forget to update both the `<div>` and the `MastSelector.build()` call within the inline `<script>` put in the `<head>` section.
 
